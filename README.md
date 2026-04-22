@@ -1,5 +1,7 @@
 # GTA VI Landing Page Clone
+    
 
+    
 ## Introduction
 This project is a high-performance, visually stunning landing page inspired by the highly anticipated Grand Theft Auto VI. Built using React, Tailwind CSS, and GSAP, it features a highly interactive and scroll-driven cinematic experience.
 
