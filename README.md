@@ -1,127 +1,48 @@
-<div align="center">
-  <br />
-    <a href="" target="_blank">
-      <img src="public/readme/hero.png" alt="Project Banner">
-    </a>
-  <br />
-  
-   <div>
-    <img src="https://img.shields.io/badge/-React-blue?style=for-the-badge&logo=react&logoColor=white" />
-    <img src="https://img.shields.io/badge/-GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  </div>
+# GTA VI Landing Page Clone
 
-  <h3 align="center">GTA VI Website w/ GSAP</h3>
+## Introduction
+This project is a high-performance, visually stunning landing page inspired by the highly anticipated Grand Theft Auto VI. Built using React, Tailwind CSS, and GSAP, it features a highly interactive and scroll-driven cinematic experience.
 
-   <div align="center">
-     Build this project step by step with our detailed tutorial on <a href="https://www.youtube.com/@javascriptmastery/videos" target="_blank"><b>JavaScript Mastery</b></a> YouTube. Join the JSM family!
-    </div>
-</div>
+The website demonstrates the power of modern web animation techniques by recreating a dynamic promotional website. It showcases smooth parallax effects, image masking, scroll-synced video playback, and pinned sections to keep users engaged as they navigate the site.
 
-## 📋 <a name="table">Table of Contents</a>
+## Tech Stack
+- **React**: Provides a declarative, component-based structure for building the user interface, managing state, and integrating complex animations.
+- **GSAP (GreenSock Animation Platform)**: The core animation engine used to orchestrate scroll-driven animations, parallax effects, image masking, and seamless timelines across sections.
+- **Tailwind CSS**: A utility-first CSS framework utilized for rapid, responsive styling and layout management.
+- **Vite**: A lightning-fast build tool and development server that provides instant hot module replacement and optimized production builds.
 
-1. 🤖 [Introduction](#introduction)
-2. ⚙️ [Tech Stack](#tech-stack)
-3. 🔋 [Features](#features)
-4. 🤸 [Quick Start](#quick-start)
-5. 🔗 [Assets](#links)
-6. 🚀 [More](#more)
+## Features
+- **Scroll-Triggered Animations**: Elements dynamically reveal and animate based on the user's scroll position, creating a cinematic feel.
+- **Parallax Effects**: Adds depth to the experience with smooth, scroll-responsive background movements.
+- **Pinned Sections**: Keeps critical content in view while other elements animate around it.
+- **Video Integration**: Scroll-synced video playback enhances the storytelling and visual impact.
+- **Custom Image Masking**: Advanced CSS and GSAP masking techniques for unique visual transitions and reveals.
+- **Fully Responsive**: Optimized to provide a seamless experience across all device sizes.
 
-## 🚨 Tutorial
+## Getting Started
 
-This repository contains the code corresponding to an in-depth **GSAP Course** available on <a href="https://jsmastery.com/" target="_blank"><b>jsmastery.com</b></a>.
+Follow these steps to run the project locally.
 
-<!-- If you prefer visual learning, this is the perfect resource for you. Follow our tutorial to learn how to build projects like these step-by-step in a beginner-friendly manner!
+### Prerequisites
+- Node.js installed on your machine
+- npm or yarn package manager
 
-<a href="https://www.youtube.com/watch?v=dCLhUialKPQ" target="_blank"><img src="https://github.com/sujatagunale/EasyRead/assets/151519281/1736fca5-a031-4854-8c09-bc110e3bc16d" /></a> -->
+### Installation
 
-## <a name="introduction">🤖 Introduction</a>
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/adrianhajdin/jsm_gta_vi_landing.git
+   cd jsm_gta_vi_landing
+   ```
 
-Recreate the viral GTA VI website with React, Tailwind CSS, and GSAP. Build and deploy a scroll-driven experience packed with cinematic animations using GSAP’s ScrollTrigger. Pin sections in place, sync video playback with scroll, and add smooth parallax and image masking effects. A modern, responsive site that brings high-impact motion design to life on the web.
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
 
-If you're getting started and need assistance or face any bugs, join our active Discord community with over **50k+** members. It's a place where people help each other out.
+3. Start the development server:
+   ```bash
+   npm run dev
+   ```
 
-<a href="https://discord.com/invite/n6EdbFJ" target="_blank"><img src="https://github.com/sujatagunale/EasyRead/assets/151519281/618f4872-1e10-42da-8213-1d69e486d02e" /></a>
-
-## <a name="tech-stack">⚙️ Tech Stack</a>
-
-- **[GSAP](https://gsap.com/)** is a powerful JavaScript animation library used in this project to create dynamic, scroll-driven visuals. Features include SplitText animations for bold text reveals, ScrollTrigger for timeline control, parallax scrolling, pinned sections, scroll-synced video playback, seamless multi-section timelines, image masking effects, and a fully custom animated carousel.
-
-- **[React](https://react.dev/)** is a declarative JavaScript library for building interactive UIs. It provides the component structure for modular development, allowing smooth integration of GSAP animations, reusable logic for scroll behavior, and support for responsive layout and state-driven UI features like carousels and video sections.
-
-- **[Tailwind CSS](https://tailwindcss.com/)** is a utility-first CSS framework that allows developers to design custom user interfaces by applying low-level utility classes directly in HTML, streamlining the design process.
-
-- **[Vite](https://vitejs.dev/)** is a lightning-fast build tool and development server that powers this project’s workflow. It enables instant hot module replacement, fast startup, and optimized production builds—ideal for an animation-heavy React site with smooth, real-time development feedback and minimal config.
-
-
-## <a name="features">🔋 Features</a>
-
-👉 **SplitText Animations**: Create impactful text reveals using GSAP’s SplitText for dynamic intros and section highlights.
-
-👉 **ScrollTrigger Effects**: Power scroll-based animations and timeline control with GSAP’s ScrollTrigger.
-
-👉 **Parallax Scrolling**: Add immersive depth with smooth parallax effects that respond to user scroll.
-
-👉 **Pinned Sections**: Lock sections in view while animating content for engaging scroll experiences.
-
-👉 **Scroll-Synced Video Playback**: Sync video progress with scroll position for cinematic storytelling.
-
-👉 **Seamless Timeline Animations**: Craft smooth animation timelines that span across multiple sections.
-
-👉 **Responsive Design**: Ensure fluid UI and adaptive GSAP animations across all screen sizes.
-
-And many more, including enhanced security and optimized video performance!
-
-## <a name="quick-start">🤸 Quick Start</a>
-
-Follow these steps to set up the project locally on your machine.
-
-**Prerequisites**
-
-Make sure you have the following installed on your machine:
-
-- [Git](https://git-scm.com/)
-- [Node.js](https://nodejs.org/en)
-- [npm](https://www.npmjs.com/) (Node Package Manager)
-
-**Cloning the Repository**
-
-```bash
-git clone https://github.com/adrianhajdin/jsm_gta_vi_landing.git
-cd jsm_gta_vi_landing
-```
-
-**Installation**
-
-Install the project dependencies using npm:
-
-```bash
-npm install
-```
-
-**Running the Project**
-
-```bash
-npm run dev
-```
-
-Open [http://localhost:5173](http://localhost:5173) in your browser to view the project.
-
-## <a name="links">🔗 Assets</a>
-
-Assets and snippets used in the project can be found in the **[video kit](https://jsmastery.com/video-kit/55ee213c-02df-43a0-9857-79f9a823b50c)**.
-
-<a href="https://jsmastery.com/video-kit/55ee213c-02df-43a0-9857-79f9a823b50c" target="_blank">
-  <img src="public/readme/videokit.png" alt="Video Kit Banner">
-</a>
-
-## <a name="more">🚀 More</a>
-
-**Advance your skills with our GSAP Pro Course!**
-
-Enjoyed creating this project? Dive deeper into our PRO courses for a richer learning adventure. They're packed with
-detailed explanations, cool features, and exercises to boost your skills. Give it a go!
-
-<a href="https://jsmastery.com" target="_blank">
-  <img src="public/readme/jsmpro.png" alt="Project Banner">
-</a>
+4. Open `http://localhost:5173` in your browser to view the website.
